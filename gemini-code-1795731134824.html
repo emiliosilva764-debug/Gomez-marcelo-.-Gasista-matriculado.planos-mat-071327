@@ -1,0 +1,1371 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Básico -->
+    <title>Marcelo Gómez | Gasista Matriculado Mat. 071327 - Planos e Instalaciones en Luján</title>
+    <meta name="description" content="Marcelo Gómez - Gasista Matriculado Mat. 071327 en Luján (Patricios 1938). Planos de gas, habilitaciones, instalaciones reglamentarias, calefacción, artefactos y estimaciones en línea. Tel: 02323 67-6391.">
+    <meta name="robots" content="index, follow">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <!-- FontAwesome para Íconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        /* ==========================================================================
+           VARIABLES CSS REUTILIZABLES (PALETA GAS & PLANOS TÉCNICOS)
+           ========================================================================== */
+        :root {
+            --color-primario: #15629a;     /* Azul Institucional */
+            --color-secundario: #0d4570;   /* Azul Profundo para contrastes */
+            --color-celeste: #009fe3;      /* Celeste Matrícula / Planos */
+            --color-acento: #ec9731;       /* Naranja Llama / Acción */
+            --color-acento-hover: #d88320;
+            --color-blanco: #ffffff;
+            --color-fondo: #f3f7fa;
+            --color-texto: #1e293b;
+            --color-texto-suave: #5b677d;
+
+            /* Tipografías */
+            --fuente-titulos: 'Montserrat', sans-serif;
+            --fuente-texto: 'Open Sans', sans-serif;
+
+            /* Bordes y Sombras */
+            --border-radius: 8px;
+            --shadow-sm: 0 2px 6px rgba(13, 69, 112, 0.08);
+            --shadow-md: 0 6px 16px rgba(13, 69, 112, 0.14);
+            --shadow-lg: 0 12px 28px rgba(13, 69, 112, 0.22);
+            --transition: all 0.3s ease;
+        }
+
+        /* ==========================================================================
+           RESET & ESTILOS GENERALES
+           ========================================================================== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--fuente-texto);
+            color: var(--color-texto);
+            background-color: var(--color-fondo);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: var(--fuente-titulos);
+            font-weight: 800;
+            line-height: 1.2;
+            color: var(--color-secundario);
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+
+        .section-padding {
+            padding: 80px 0;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 15px 30px;
+            border-radius: var(--border-radius);
+            font-family: var(--fuente-titulos);
+            font-weight: 700;
+            text-transform: uppercase;
+            font-size: 0.95rem;
+            letter-spacing: 0.5px;
+            cursor: pointer;
+            transition: var(--transition);
+            border: none;
+        }
+
+        .btn-primary {
+            background-color: var(--color-acento);
+            color: var(--color-blanco);
+            box-shadow: 0 4px 14px rgba(236, 151, 49, 0.38);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--color-acento-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(236, 151, 49, 0.5);
+        }
+
+        .btn-azul {
+            background-color: var(--color-primario);
+            color: var(--color-blanco);
+        }
+
+        .btn-azul:hover {
+            background-color: var(--color-secundario);
+            transform: translateY(-2px);
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 7px 16px;
+            background-color: rgba(0, 159, 227, 0.12);
+            color: var(--color-secundario);
+            border: 1px solid rgba(0, 159, 227, 0.4);
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            margin-bottom: 18px;
+            text-transform: uppercase;
+        }
+
+        .section-title {
+            font-size: 2.2rem;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+        }
+
+        .section-subtitle {
+            color: var(--color-texto-suave);
+            max-width: 680px;
+            margin: 0 auto 50px auto;
+            font-size: 1.05rem;
+        }
+
+        /* ==========================================================================
+           1. TOP BAR FINA
+           ========================================================================== */
+        .top-bar {
+            background-color: var(--color-secundario);
+            color: var(--color-blanco);
+            padding: 9px 0;
+            font-size: 0.85rem;
+            border-bottom: 3px solid var(--color-acento);
+        }
+
+        .top-bar .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .top-bar-info {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            flex-wrap: wrap;
+        }
+
+        .top-bar-info i {
+            color: var(--color-acento);
+        }
+
+        .top-bar-actions {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            flex-wrap: wrap;
+        }
+
+        .top-bar-link {
+            color: var(--color-blanco);
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            transition: var(--transition);
+        }
+
+        .top-bar-link i.fa-whatsapp {
+            color: #25D366;
+            font-size: 1rem;
+        }
+
+        .top-bar-link i.fa-clock {
+            color: var(--color-acento);
+        }
+
+        .top-bar-link:hover {
+            color: var(--color-acento);
+        }
+
+        /* ==========================================================================
+           2. HEADER STICKY
+           ========================================================================== */
+        .main-header {
+            position: sticky;
+            top: 0;
+            background-color: var(--color-blanco);
+            box-shadow: var(--shadow-sm);
+            z-index: 1000;
+        }
+
+        .main-header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 82px;
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo-svg-header {
+            height: 56px;
+            width: 56px;
+            flex-shrink: 0;
+            filter: drop-shadow(0 2px 6px rgba(13, 69, 112, 0.16));
+        }
+
+        .logo-text {
+            font-size: 1.25rem;
+            font-weight: 900;
+            color: var(--color-secundario);
+            text-transform: uppercase;
+            line-height: 1.1;
+        }
+
+        .logo-text span {
+            color: var(--color-primario);
+            display: block;
+            font-size: 0.76rem;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            margin-top: 2px;
+        }
+
+        .nav-menu {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            list-style: none;
+        }
+
+        .nav-link {
+            font-family: var(--fuente-titulos);
+            font-weight: 700;
+            font-size: 0.86rem;
+            color: var(--color-primario);
+            transition: var(--transition);
+        }
+
+        .nav-link:hover {
+            color: var(--color-acento);
+        }
+
+        .hamburger {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            color: var(--color-secundario);
+            cursor: pointer;
+        }
+
+        /* ==========================================================================
+           3. HERO SECTION
+           ========================================================================== */
+        .hero {
+            padding: 75px 0;
+            background: linear-gradient(135deg, var(--color-blanco) 0%, #e4eef6 100%);
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.15fr 0.85fr;
+            gap: 45px;
+            align-items: center;
+        }
+
+        .hero-title {
+            font-size: 2.6rem;
+            margin-bottom: 18px;
+            text-transform: uppercase;
+            color: var(--color-secundario);
+        }
+
+        .hero-title span {
+            color: var(--color-acento);
+        }
+
+        .hero-subtitle {
+            font-size: 1.1rem;
+            color: var(--color-texto-suave);
+            margin-bottom: 26px;
+        }
+
+        .cert-box {
+            display: inline-flex;
+            align-items: center;
+            gap: 15px;
+            background-color: var(--color-blanco);
+            padding: 14px 20px;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow-sm);
+            border-left: 4px solid var(--color-celeste);
+            margin-bottom: 28px;
+        }
+
+        .cert-icon-circle {
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            background-color: rgba(0, 159, 227, 0.12);
+            color: var(--color-primario);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.35rem;
+            flex-shrink: 0;
+        }
+
+        .cert-text strong {
+            display: block;
+            font-family: var(--fuente-titulos);
+            color: var(--color-secundario);
+            font-size: 0.95rem;
+            text-transform: uppercase;
+        }
+
+        .cert-text span {
+            font-size: 0.85rem;
+            color: var(--color-texto-suave);
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .hero-image-wrapper {
+            position: relative;
+        }
+
+        .hero-image {
+            width: 100%;
+            height: 440px;
+            object-fit: cover;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow-lg);
+            border-bottom: 5px solid var(--color-acento);
+        }
+
+        .hero-schedule-tag {
+            position: absolute;
+            bottom: 20px;
+            left: 20px;
+            background-color: var(--color-secundario);
+            color: var(--color-blanco);
+            padding: 10px 18px;
+            border-radius: var(--border-radius);
+            font-family: var(--fuente-titulos);
+            font-size: 0.85rem;
+            font-weight: 800;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            border-left: 4px solid var(--color-acento);
+            box-shadow: var(--shadow-md);
+        }
+
+        .hero-schedule-tag i {
+            color: var(--color-acento);
+        }
+
+        /* ==========================================================================
+           4. SERVICIOS
+           ========================================================================== */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 28px;
+            margin-bottom: 50px;
+        }
+
+        .service-card {
+            background-color: var(--color-blanco);
+            border-radius: var(--border-radius);
+            padding: 32px 26px;
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition);
+            border: 1px solid #e2e8f0;
+            border-top: 4px solid var(--color-primario);
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-md);
+            border-top-color: var(--color-acento);
+        }
+
+        .service-icon {
+            width: 62px;
+            height: 62px;
+            background-color: rgba(21, 98, 154, 0.1);
+            color: var(--color-primario);
+            border-radius: var(--border-radius);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.6rem;
+            margin-bottom: 20px;
+            transition: var(--transition);
+        }
+
+        .service-card:hover .service-icon {
+            background-color: var(--color-acento);
+            color: var(--color-blanco);
+        }
+
+        .service-title {
+            font-size: 1.22rem;
+            margin-bottom: 12px;
+        }
+
+        .service-desc {
+            color: var(--color-texto-suave);
+            font-size: 0.95rem;
+        }
+
+        /* Banner Estimaciones en Línea y Matrícula */
+        .guarantee-banner {
+            background: linear-gradient(90deg, var(--color-secundario) 0%, var(--color-primario) 100%);
+            color: var(--color-blanco);
+            border-radius: var(--border-radius);
+            padding: 35px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            border-left: 6px solid var(--color-celeste);
+        }
+
+        .guarantee-banner-left {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            max-width: 720px;
+        }
+
+        .guarantee-badge-box {
+            width: 66px;
+            height: 66px;
+            border-radius: var(--border-radius);
+            background-color: rgba(255, 255, 255, 0.12);
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            color: var(--color-acento);
+            flex-shrink: 0;
+        }
+
+        .guarantee-banner-text h3 {
+            color: var(--color-blanco);
+            font-size: 1.4rem;
+            margin-bottom: 6px;
+        }
+
+        .guarantee-banner-text p {
+            color: #e2e8f0;
+            font-size: 0.96rem;
+        }
+
+        /* ==========================================================================
+           5. PLANOS Y TRÁMITES DE GAS
+           ========================================================================== */
+        .process-section {
+            background-color: var(--color-blanco);
+        }
+
+        .process-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 24px;
+            margin-bottom: 30px;
+        }
+
+        .process-card {
+            background-color: var(--color-fondo);
+            border-radius: var(--border-radius);
+            padding: 26px;
+            border-left: 5px solid var(--color-primario);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .process-step {
+            display: inline-block;
+            background-color: var(--color-primario);
+            color: var(--color-blanco);
+            font-family: var(--fuente-titulos);
+            font-size: 0.78rem;
+            font-weight: 800;
+            padding: 4px 12px;
+            border-radius: 50px;
+            margin-bottom: 12px;
+            text-transform: uppercase;
+        }
+
+        .process-card h3 {
+            font-size: 1.12rem;
+            margin-bottom: 10px;
+        }
+
+        .process-card p {
+            font-size: 0.93rem;
+            color: var(--color-texto-suave);
+        }
+
+        .gallery-actions {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        /* ==========================================================================
+           6. SOBRE NOSOTROS (TARJETA DE MATRÍCULA)
+           ========================================================================== */
+        .about-grid {
+            display: grid;
+            grid-template-columns: 0.9fr 1.1fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .about-brand-card {
+            background: linear-gradient(145deg, var(--color-secundario) 0%, var(--color-primario) 100%);
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow-lg);
+            padding: 36px 28px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: var(--color-blanco);
+            border-bottom: 5px solid var(--color-acento);
+            min-height: 360px;
+        }
+
+        .about-logo-svg {
+            width: 150px;
+            height: 150px;
+            margin-bottom: 18px;
+        }
+
+        .about-brand-card h3 {
+            color: var(--color-blanco);
+            font-size: 1.45rem;
+            margin-bottom: 6px;
+            text-transform: uppercase;
+        }
+
+        .about-matricula-tag {
+            background-color: var(--color-acento);
+            color: var(--color-blanco);
+            font-family: var(--fuente-titulos);
+            font-weight: 800;
+            font-size: 0.88rem;
+            padding: 6px 16px;
+            border-radius: 50px;
+            margin-bottom: 12px;
+            letter-spacing: 0.5px;
+        }
+
+        .about-brand-card p {
+            color: #e2e8f0;
+            font-size: 0.92rem;
+        }
+
+        .about-content p {
+            margin-bottom: 15px;
+            color: var(--color-texto-suave);
+        }
+
+        .about-highlight {
+            font-weight: 700;
+            color: var(--color-secundario);
+            border-left: 4px solid var(--color-acento);
+            padding: 12px 15px;
+            background-color: rgba(236, 151, 49, 0.1);
+            margin: 20px 0;
+        }
+
+        /* ==========================================================================
+           7. POR QUÉ ELEGIRNOS
+           ========================================================================== */
+        .why-us {
+            background-color: #e4eef6;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+        }
+
+        .feature-card {
+            background-color: var(--color-blanco);
+            padding: 30px 20px;
+            border-radius: var(--border-radius);
+            text-align: center;
+            box-shadow: var(--shadow-sm);
+            border-bottom: 3px solid var(--color-primario);
+        }
+
+        .feature-icon {
+            font-size: 2.2rem;
+            color: var(--color-acento);
+            margin-bottom: 15px;
+        }
+
+        .feature-title {
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+        }
+
+        .feature-desc {
+            font-size: 0.9rem;
+            color: var(--color-texto-suave);
+        }
+
+        /* ==========================================================================
+           8. TESTIMONIOS
+           ========================================================================== */
+        .rating-summary {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            margin: 0 auto 40px auto;
+            background-color: var(--color-blanco);
+            padding: 15px 30px;
+            border-radius: 50px;
+            width: fit-content;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid #d5e3ef;
+        }
+
+        .stars {
+            color: var(--color-acento);
+            font-size: 1.2rem;
+        }
+
+        .rating-score {
+            font-weight: 800;
+            font-size: 1.2rem;
+            color: var(--color-secundario);
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-bottom: 30px;
+        }
+
+        .testimonial-card {
+            background-color: var(--color-blanco);
+            padding: 30px;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow-sm);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            border-bottom: 3px solid var(--color-primario);
+        }
+
+        .testimonial-text {
+            font-style: italic;
+            color: var(--color-texto-suave);
+            margin-bottom: 20px;
+            font-size: 0.95rem;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .author-avatar {
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            background-color: var(--color-primario);
+            color: var(--color-blanco);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 800;
+            font-family: var(--fuente-titulos);
+        }
+
+        .author-info h4 {
+            font-size: 0.95rem;
+            margin-bottom: 2px;
+        }
+
+        .author-info span {
+            font-size: 0.8rem;
+            color: var(--color-texto-suave);
+        }
+
+        /* ==========================================================================
+           9. MAPA EMBEBIDO (PATRICIOS 1938, LUJÁN: -34.5605191, -59.0967373)
+           ========================================================================== */
+        .map-section {
+            line-height: 0;
+        }
+
+        .map-container {
+            width: 100%;
+            height: 380px;
+            border: 0;
+        }
+
+        /* ==========================================================================
+           10. BANNER CTA FINAL
+           ========================================================================== */
+        .final-cta {
+            background: linear-gradient(rgba(13, 69, 112, 0.92), rgba(21, 98, 154, 0.94)), url('https://images.unsplash.com/photo-1585704032915-c3400ca199e7?auto=format&fit=crop&w=1200&q=80');
+            background-size: cover;
+            background-position: center;
+            color: var(--color-blanco);
+            text-align: center;
+        }
+
+        .final-cta h2 {
+            color: var(--color-blanco);
+            font-size: 2.4rem;
+            margin-bottom: 15px;
+        }
+
+        .final-cta p {
+            font-size: 1.08rem;
+            color: #f1f5f9;
+            margin-bottom: 30px;
+            max-width: 660px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* ==========================================================================
+           11. FOOTER
+           ========================================================================== */
+        .main-footer {
+            background-color: var(--color-secundario);
+            color: #dce8f2;
+            padding-top: 60px;
+            padding-bottom: 20px;
+            font-size: 0.9rem;
+            border-top: 4px solid var(--color-acento);
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-col h4 {
+            color: var(--color-blanco);
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+        }
+
+        .footer-col p {
+            margin-bottom: 12px;
+        }
+
+        .footer-col i {
+            color: var(--color-acento);
+            margin-right: 6px;
+        }
+
+        .footer-cert {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-top: 15px;
+            background: rgba(255, 255, 255, 0.08);
+            padding: 12px 14px;
+            border-radius: var(--border-radius);
+            border-left: 3px solid var(--color-acento);
+        }
+
+        .footer-cert i {
+            font-size: 1.5rem;
+            color: var(--color-acento);
+            margin-right: 0;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.15);
+            font-size: 0.85rem;
+        }
+
+        /* ==========================================================================
+           12. BOTÓN FLOTANTE WHATSAPP CON BURBUJA
+           ========================================================================== */
+        .whatsapp-float-container {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            z-index: 999;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+        }
+
+        .whatsapp-chat-bubble {
+            background-color: var(--color-blanco);
+            padding: 12px 18px;
+            border-radius: 18px;
+            border-bottom-right-radius: 4px;
+            box-shadow: var(--shadow-lg);
+            margin-bottom: 10px;
+            font-size: 0.85rem;
+            color: var(--color-secundario);
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            border: 2px solid var(--color-acento);
+            animation: pulse-bubble 3s infinite;
+        }
+
+        .whatsapp-btn-float {
+            width: 60px;
+            height: 60px;
+            background-color: #25D366;
+            color: var(--color-blanco);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.45);
+            transition: var(--transition);
+        }
+
+        .whatsapp-btn-float:hover {
+            transform: scale(1.1);
+        }
+
+        @keyframes pulse-bubble {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-5px); }
+        }
+
+        /* ==========================================================================
+           RESPONSIVE DESIGN
+           ========================================================================== */
+        @media (max-width: 768px) {
+            .hero-grid, .about-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-title {
+                font-size: 2rem;
+            }
+
+            .hero-image {
+                height: 300px;
+            }
+
+            .hamburger {
+                display: block;
+            }
+
+            .nav-menu {
+                position: absolute;
+                top: 82px;
+                left: 0;
+                width: 100%;
+                background-color: var(--color-blanco);
+                flex-direction: column;
+                padding: 20px 0;
+                box-shadow: var(--shadow-md);
+                display: none;
+            }
+
+            .nav-menu.active {
+                display: flex;
+            }
+
+            .top-bar .container {
+                justify-content: center;
+                text-align: center;
+            }
+
+            .guarantee-banner {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .guarantee-banner-left {
+                flex-direction: column;
+            }
+
+            .whatsapp-chat-bubble {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1. TOP BAR FINA -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-bar-info">
+                <span><i class="fa-solid fa-fire-flame-curved"></i> Marcelo Gómez • Gasista Matriculado (Mat. 071327)</span>
+                <span><i class="fa-solid fa-location-dot"></i> Patricios 1938, Luján</span>
+            </div>
+            <div class="top-bar-actions">
+                <span class="top-bar-link">
+                    <i class="fa-solid fa-clock"></i> Abierto hasta las 18:00 hs
+                </span>
+                <a href="https://wa.me/5492323676391?text=Hola%20Marcelo,%20necesito%20consultar%20por%20un%20plano%20o%20instalaci%C3%B3n%20de%20gas" target="_blank" rel="noopener noreferrer" class="top-bar-link">
+                    <i class="fa-brands fa-whatsapp"></i> 02323 67-6391
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. HEADER STICKY -->
+    <header class="main-header">
+        <div class="container">
+            <a href="#inicio" class="logo-container">
+                <svg class="logo-svg-header" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Logo Marcelo Gómez Gasista Matriculado">
+                    <rect x="4" y="4" width="112" height="112" rx="18" fill="#15629a" stroke="#ec9731" stroke-width="4"/>
+                    <path d="M60 22 C46 42 38 54 38 68 C38 81 48 91 60 91 C72 91 82 81 82 68 C82 54 74 42 60 22 Z" fill="#ec9731"/>
+                    <path d="M60 44 C53 55 49 62 49 70 C49 77 54 82 60 82 C66 82 71 77 71 70 C71 62 67 55 60 44 Z" fill="#ffffff"/>
+                    <text x="60" y="107" text-anchor="middle" fill="#ffffff" font-family="Montserrat, sans-serif" font-weight="900" font-size="13" letter-spacing="0.5">MAT. 071327</text>
+                </svg>
+                <div class="logo-text">
+                    Marcelo Gómez
+                    <span>Gasista Matriculado • Mat. 071327</span>
+                </div>
+            </a>
+
+            <button class="hamburger" id="hamburger-btn" aria-label="Abrir menú de navegación">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                <li><a href="#servicios" class="nav-link">Servicios</a></li>
+                <li><a href="#planos" class="nav-link">Planos y Trámites</a></li>
+                <li><a href="#sobre-nosotros" class="nav-link">Sobre Mí</a></li>
+                <li><a href="#por-que-elegirnos" class="nav-link">Por qué elegirme</a></li>
+                <li><a href="#testimonios" class="nav-link">Opiniones</a></li>
+                <li><a href="#contacto" class="nav-link">Contacto</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- 3. HERO SECTION -->
+    <section id="inicio" class="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <div class="badge">
+                        <i class="fa-solid fa-certificate"></i> Gasista Matriculado • Matrícula N° 071327
+                    </div>
+                    <h1 class="hero-title">
+                        Instalador de Gas y <span>Planos Habilitados</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        Confección y presentación de planos, instalaciones de gas reglamentarias, rehabilitaciones, calefacción y estimaciones en línea en <strong>Luján y zona</strong> por <strong>Marcelo Gómez</strong>.
+                    </p>
+
+                    <div class="cert-box">
+                        <div class="cert-icon-circle">
+                            <i class="fa-solid fa-file-signature"></i>
+                        </div>
+                        <div class="cert-text">
+                            <strong>Matrícula Oficial 071327 • Estimaciones en Línea</strong>
+                            <span>Patricios 1938, Luján • Atención de lunes a sábado hasta las 18:00 hs.</span>
+                        </div>
+                    </div>
+
+                    <div class="hero-actions">
+                        <a href="https://wa.me/5492323676391?text=Hola%20Marcelo,%20quiero%20solicitar%20una%20estimaci%C3%B3n%20en%20l%C3%ADnea%20para%20un%20trabajo%20de%20gas" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                            <i class="fa-brands fa-whatsapp"></i> Pedir Estimación en Línea
+                        </a>
+                        <a href="#servicios" class="btn btn-azul">Ver Servicios</a>
+                    </div>
+                </div>
+
+                <div class="hero-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1585704032915-c3400ca199e7?auto=format&fit=crop&w=800&q=80" alt="Instalación reglamentaria de cañerías de gas por Marcelo Gómez" class="hero-image" loading="lazy">
+                    <div class="hero-schedule-tag">
+                        <i class="fa-solid fa-star"></i> 5.0 en Google • 02323 67-6391
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. SERVICIOS -->
+    <section id="servicios" class="section-padding">
+        <div class="container">
+            <div class="text-center">
+                <h2 class="section-title">Servicios de Gas y Planos Técnicos</h2>
+                <p class="section-subtitle">Ejecución bajo normativa vigente (NAG-200) para viviendas particulares, obras nuevas, comercios y consorcios.</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-compass-drafting"></i></div>
+                    <h3 class="service-title">Planos y Habilitaciones</h3>
+                    <p class="service-desc">Relevamiento, confección y presentación de planos reglamentarios, pedidos de medidor, aumentos de consumo y trámites ante la distribuidora.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-fire-flame-curved"></i></div>
+                    <h3 class="service-title">Instalaciones de Gas</h3>
+                    <p class="service-desc">Tendido de cañerías internas y prolongaciones en termofusión (Sigas) y epoxi, colocación de nichos, reguladores y llaves de paso aprobadas.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                    <h3 class="service-title">Rehabilitaciones y Pruebas</h3>
+                    <p class="service-desc">Pruebas de hermeticidad, detección y reparación de pérdidas, adecuación de rejillas de ventilación y conductos de evacuación de gases.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-temperature-high"></i></div>
+                    <h3 class="service-title">Artefactos y Calefacción</h3>
+                    <p class="service-desc">Instalación y puesta en marcha de cocinas, hornos, estufas tiro balanceado, calefones, termotanques y calderas bajo norma.</p>
+                </div>
+            </div>
+
+            <div class="guarantee-banner">
+                <div class="guarantee-banner-left">
+                    <div class="guarantee-badge-box">
+                        <i class="fa-solid fa-laptop-file"></i>
+                    </div>
+                    <div class="guarantee-banner-text">
+                        <h3>Estimaciones en Línea y Asesoramiento Matriculado</h3>
+                        <p>Envianos tu consulta, plano o detalle de obra por WhatsApp y recibí una estimación clara antes de comenzar el trabajo. Respaldo oficial con Matrícula 071327.</p>
+                    </div>
+                </div>
+                <a href="https://wa.me/5492323676391?text=Hola%20Marcelo,%20necesito%20una%20estimaci%C3%B3n%20en%20l%C3%ADnea%20por%20un%20trabajo%20de%20gas" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                    Consultar Ahora
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. PLANOS Y TRÁMITES DE GAS -->
+    <section id="planos" class="section-padding process-section">
+        <div class="container">
+            <div class="text-center">
+                <h2 class="section-title">Gestión de Planos y Habilitaciones</h2>
+                <p class="section-subtitle">Acompañamiento técnico completo desde la primera inspección hasta la colocación del medidor y habilitación final.</p>
+            </div>
+
+            <div class="process-grid">
+                <div class="process-card">
+                    <span class="process-step">Paso 1 • Relevamiento</span>
+                    <h3>Visita Técnica y Cálculo</h3>
+                    <p>Relevamiento de obra, cálculo de consumo de artefactos, dimensionamiento de cañerías y verificación de ventilaciones reglamentarias.</p>
+                </div>
+
+                <div class="process-card">
+                    <span class="process-step">Paso 2 • Documentación</span>
+                    <h3>Confección de Planos (Mat. 071327)</h3>
+                    <p>Elaboración y firma de planos conforme a obra o proyecto para presentación oficial y aprobación sin observaciones.</p>
+                </div>
+
+                <div class="process-card">
+                    <span class="process-step">Paso 3 • Ejecución y Prueba</span>
+                    <h3>Instalación y Prueba de Hermeticidad</h3>
+                    <p>Montaje con materiales aprobados, prueba manométrica de estanqueidad y coordinación de inspección para habilitación del suministro.</p>
+                </div>
+            </div>
+
+            <div class="gallery-actions">
+                <a href="https://wa.me/5492323676391?text=Hola%20Marcelo,%20necesito%20consultar%20por%20planos%20y%20habilitaci%C3%B3n%20de%20gas" target="_blank" rel="noopener noreferrer" class="btn btn-azul">
+                    <i class="fa-brands fa-whatsapp"></i> Consultar por Planos
+                </a>
+                <a href="https://www.google.com.ar/maps/place/Gomez+marcelo+.+Gasista+matriculado.planos+mat+071327/data=!4m7!3m6!1s0x95bc879066507d3b:0x1f9a50317b6cd03b!8m2!3d-34.5605191!4d-59.0967373!16s%2Fg%2F11rfn28k1t!19sChIJO31QZpCHvJURO9BsezFQmh8" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                    <i class="fa-solid fa-location-dot"></i> Cómo Llegar en Google Maps
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. SOBRE NOSOTROS -->
+    <section id="sobre-nosotros" class="section-padding">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-brand-card">
+                    <svg class="about-logo-svg" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sello Marcelo Gómez Gasista Matriculado">
+                        <circle cx="60" cy="60" r="54" fill="rgba(255,255,255,0.08)" stroke="#ec9731" stroke-width="4"/>
+                        <path d="M60 22 C46 42 38 54 38 68 C38 81 48 91 60 91 C72 91 82 81 82 68 C82 54 74 42 60 22 Z" fill="#ec9731"/>
+                        <path d="M60 44 C53 55 49 62 49 70 C49 77 54 82 60 82 C66 82 71 77 71 70 C71 62 67 55 60 44 Z" fill="#ffffff"/>
+                    </svg>
+                    <h3>Marcelo Gómez</h3>
+                    <div class="about-matricula-tag">MATRÍCULA 071327</div>
+                    <p>Instalador de Gas Matriculado • Confección de Planos • Patricios 1938, Luján</p>
+                </div>
+
+                <div class="about-content">
+                    <div class="badge"><i class="fa-solid fa-user-gear"></i> Atención Directa • Trabajo Reglamentario</div>
+                    <h2 class="section-title">Sobre Marcelo Gómez</h2>
+                    <p>Soy <strong>Marcelo Gómez</strong>, <strong>Gasista Matriculado (Mat. 071327)</strong> con ubicación en <strong>Patricios 1938, Luján</strong>. Brindo soluciones técnicas en instalaciones de gas domiciliarias y comerciales, confección de planos y habilitaciones oficiales.</p>
+
+                    <div class="about-highlight">
+                        "La seguridad en una instalación de gas depende del cumplimiento estricto de la normativa: materiales aprobados, ventilaciones reglamentarias y pruebas verificadas."
+                    </div>
+
+                    <p>Ya sea que necesites presentar planos para una obra nueva, rehabilitar un suministro cortado, instalar artefactos a gas o pedir una estimación en línea para tu proyecto, contás con asesoramiento profesional y atención personalizada.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. POR QUÉ ELEGIRNOS -->
+    <section id="por-que-elegirnos" class="section-padding why-us">
+        <div class="container">
+            <div class="text-center">
+                <h2 class="section-title">Por Qué Elegir Mi Servicio</h2>
+                <p class="section-subtitle">Respaldo matriculado, precisión técnica y compromiso en cada obra.</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-certificate"></i></div>
+                    <h3 class="feature-title">Matrícula 071327</h3>
+                    <p class="feature-desc">Habilitación oficial para firma de planos, trámites técnicos y aprobación de instalaciones.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-compass-drafting"></i></div>
+                    <h3 class="feature-title">Especialista en Planos</h3>
+                    <p class="feature-desc">Documentación técnica prolija y conforme a la reglamentación vigente para evitar demoras.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-laptop-file"></i></div>
+                    <h3 class="feature-title">Estimaciones en Línea</h3>
+                    <p class="feature-desc">Consultas ágiles y presupuestos claros antes de iniciar cualquier trabajo.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                    <h3 class="feature-title">Seguridad Garantizada</h3>
+                    <p class="feature-desc">Pruebas de hermeticidad, control de tiraje y verificación completa de cada artefacto.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. TESTIMONIOS -->
+    <section id="testimonios" class="section-padding">
+        <div class="container">
+            <div class="text-center">
+                <h2 class="section-title">Opiniones de Clientes</h2>
+                <p class="section-subtitle">Calificación perfecta en Google por la seriedad y calidad en cada instalación y plano presentado.</p>
+            </div>
+
+            <div class="rating-summary">
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="rating-score">5.0 / 5.0</div>
+                <span style="color: var(--color-texto-suave); font-size: 0.9rem;">(Calificación en Google)</span>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"Excelente trabajo con los planos y toda la instalación de gas de la casa. Aprobó la inspección sin ninguna observación y cumplió con los plazos."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">AG</div>
+                        <div class="author-info">
+                            <h4>Alejandro G.</h4>
+                            <span>Planos y Habilitación</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"Muy responsable y prolijo. Nos asesoró con claridad desde la primera consulta y dejó la instalación funcionando impecable y segura."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">MF</div>
+                        <div class="author-info">
+                            <h4>Mariana F.</h4>
+                            <span>Instalación de Gas</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"Solicitamos presupuesto para adecuar las ventilaciones y colocar artefactos nuevos. Atención puntual, transparente y muy profesional."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">DP</div>
+                        <div class="author-info">
+                            <h4>Diego P.</h4>
+                            <span>Adecuación y Artefactos</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. MAPA EMBEBIDO (PATRICIOS 1938, LUJÁN: -34.5605191, -59.0967373) -->
+    <section class="map-section" id="ubicacion">
+        <iframe
+            class="map-container"
+            src="https://maps.google.com/maps?q=-34.5605191,-59.0967373&t=&z=16&ie=UTF8&iwloc=&output=embed"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Ubicación Marcelo Gómez Gasista Matriculado - Patricios 1938">
+        </iframe>
+    </section>
+
+    <!-- 10. BANNER CTA FINAL -->
+    <section id="contacto" class="section-padding final-cta">
+        <div class="container">
+            <h2>¿Necesitás Planos o una Instalación de Gas Matriculada?</h2>
+            <p>Comunicate con Marcelo Gómez (Mat. 071327) para solicitar una estimación en línea o coordinar una visita técnica en Luján y zona.</p>
+            <div style="display: flex; justify-content: center; gap: 15px; flex-wrap: wrap;">
+                <a href="https://wa.me/5492323676391?text=Hola%20Marcelo,%20quiero%20hacerte%20una%20consulta%20por%20planos%20o%20instalaci%C3%B3n%20de%20gas" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="font-size: 1.02rem; padding: 18px 32px;">
+                    <i class="fa-brands fa-whatsapp"></i> WhatsApp: 02323 67-6391
+                </a>
+                <a href="tel:+542323676391" class="btn btn-azul" style="font-size: 1.02rem; padding: 18px 28px; border: 1px solid rgba(255,255,255,0.25);">
+                    <i class="fa-solid fa-phone"></i> Llamar: 02323 67-6391
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 11. FOOTER -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Marcelo Gómez • Gasista Matriculado</h4>
+                    <p>Instalador de gas matriculado y confección de planos reglamentarios con estimaciones en línea y atención personalizada.</p>
+                    <div class="footer-cert">
+                        <i class="fa-solid fa-certificate"></i>
+                        <span><strong>Matrícula N° 071327</strong><br>Instalaciones y planos bajo normativa</span>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Servicios Principales</h4>
+                    <p><i class="fa-solid fa-check"></i> Confección y firma de planos de gas</p>
+                    <p><i class="fa-solid fa-check"></i> Habilitaciones y pedidos de medidor</p>
+                    <p><i class="fa-solid fa-check"></i> Instalaciones internas y prolongaciones</p>
+                    <p><i class="fa-solid fa-check"></i> Pruebas de hermeticidad y artefactos</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Contacto y Ubicación</h4>
+                    <p><i class="fa-brands fa-whatsapp"></i> WhatsApp: 02323 67-6391</p>
+                    <p><i class="fa-solid fa-phone"></i> Teléfono: (02323) 67-6391</p>
+                    <p><i class="fa-solid fa-location-dot"></i> Patricios 1938, Luján, Buenos Aires</p>
+                    <p><i class="fa-solid fa-clock"></i> Horario: Abierto hasta las 18:00 hs</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© <span id="year"></span> Marcelo Gómez - Gasista Matriculado (Mat. 071327). Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 12. BOTÓN FLOTANTE WHATSAPP CON BURBUJA -->
+    <div class="whatsapp-float-container">
+        <div class="whatsapp-chat-bubble">
+            <i class="fa-solid fa-fire-flame-curved" style="color: var(--color-acento);"></i> ¡Hola! Pedí tu estimación en línea (Mat. 071327)
+        </div>
+        <a href="https://wa.me/5492323676391?text=Hola%20Marcelo,%20quiero%20solicitar%20una%20estimaci%C3%B3n%20en%20l%C3%ADnea" target="_blank" rel="noopener noreferrer" class="whatsapp-btn-float" aria-label="Contactar a Marcelo Gómez por WhatsApp">
+            <i class="fa-brands fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <!-- JAVASCRIPT VANILLA -->
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        const hamburgerBtn = document.getElementById('hamburger-btn');
+        const navMenu = document.getElementById('nav-menu');
+
+        hamburgerBtn.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            const icon = hamburgerBtn.querySelector('i');
+            if (navMenu.classList.contains('active')) {
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-xmark');
+            } else {
+                icon.classList.remove('fa-xmark');
+                icon.classList.add('fa-bars');
+            }
+        });
+
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+                const icon = hamburgerBtn.querySelector('i');
+                if (icon) {
+                    icon.classList.remove('fa-xmark');
+                    icon.classList.add('fa-bars');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
